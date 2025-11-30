@@ -1,3 +1,4 @@
+#undef max
 #include "vector"
 #include "wifi_conf.h"
 #include "wifi_cust_tx.h"
